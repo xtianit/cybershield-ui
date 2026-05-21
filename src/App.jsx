@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 // ─── Config ───────────────────────────────────────────────────────────────────
-const API_BASE = "http://localhost:4000/api";
+const API_BASE = "https://cybershield-backend-i4wk.onrender.com/api";
 
 // ─── Design tokens ───────────────────────────────────────────────────────────
 const T = {
